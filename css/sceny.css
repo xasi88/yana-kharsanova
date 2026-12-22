@@ -1,0 +1,29 @@
+.shapka{position:absolute;inset:0 0 auto;z-index:6;display:flex;justify-content:space-between;align-items:center;padding:12px var(--pole);color:#fff;font-weight:600;font-size:16px}
+.shapka a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}.shapka nav{display:flex;gap:28px}
+.scena{position:sticky;top:var(--top,0px)}
+.pervyj{height:100svh;min-height:560px;overflow:hidden;background:var(--kobalt);color:#fff}
+.imya{position:absolute;inset:clamp(34px,6vh,64px) 0 auto;display:flex;justify-content:center;font:700 min(20.6vw,54vh)/1.2 var(--zag);letter-spacing:-.02em;color:var(--solnce);overflow:hidden}
+.imya b{font-weight:700;display:block;transform:translateY(calc(var(--s,0)*var(--k)*1%));animation:vverh 1.1s var(--krivaya) backwards;animation-delay:calc(var(--n)*50ms)}
+.pervyj .portret{position:absolute;right:0;bottom:0;height:84%;width:auto;max-width:none;transform:translateY(calc(var(--s,0)*6%)) scale(calc(1 + var(--s,0)*.08));transform-origin:60% 100%;animation:portret 1.4s .2s var(--krivaya) backwards}
+.pervyj .tekst{position:absolute;left:var(--pole);bottom:clamp(22px,5vh,56px);width:min(44vw,560px)}
+.pervyj .tekst>*{animation:tekst .9s var(--krivaya) backwards}.pervyj p{animation-delay:.65s;margin:12px 0 20px;max-width:29em}.pervyj h1{animation-delay:.55s;font-size:clamp(34px,4.4vw,64px)}.pervyj .knopka{animation-delay:.75s}
+.pervyj .z path{stroke:var(--marker-svet);animation:cherta .7s 1.4s ease-in-out backwards}
+@keyframes vverh{from{transform:translateY(110%)}}@keyframes portret{from{transform:translateY(26%) scale(1.12)}}@keyframes tekst{from{opacity:0;transform:translateY(36px)}}@keyframes cherta{from{stroke-dashoffset:1}}
+.glava{min-height:100svh;padding:clamp(48px,9vh,104px) var(--pole);display:grid;align-items:center;gap:clamp(28px,5vw,80px)}
+.glava p{max-width:34em;margin-top:18px}.kogda{font-weight:600;margin:0 0 10px!important}
+.kletka{background:var(--list) linear-gradient(var(--kletka) 1px,transparent 1px) 0 0/28px 28px;background-image:linear-gradient(var(--kletka) 1px,transparent 1px),linear-gradient(90deg,var(--kletka) 1px,transparent 1px)}
+.start{grid-template-columns:1.25fr 1fr}.start .kadr{transform:rotate(2deg)}
+.kadr{overflow:hidden;clip-path:inset(calc((1 - var(--p,1))*100%) 0 0 0)}.kadr img{width:100%;height:100%;object-fit:cover;transform:scale(calc(1.18 - var(--p,1)*.18))}
+.start .kadr{height:min(66vh,620px);min-height:320px}.start .kadr img{object-position:78% 60%}
+.uchit{background:var(--solnce);grid-template-columns:1fr 1.15fr}.uchit .kadr{height:min(56vh,520px);min-height:300px}
+.gigant{font:700 clamp(110px,21vw,330px)/.95 var(--zag);letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:var(--kobalt)}
+.uchit h2{font-size:clamp(28px,3.4vw,52px)}
+.imperiya{background:var(--kobalt);color:#fff;grid-template-columns:1fr 1fr}.imperiya .ruka{color:var(--solnce)}.imperiya .z path{stroke:var(--marker-svet)}
+.rost{display:grid;grid-template-columns:1fr 1fr;gap:20px;height:min(64vh,560px);min-height:340px}
+.rost div{display:flex;align-items:flex-end;gap:10px;position:relative;border-bottom:3px solid #fff}
+.rost i{flex:1;height:var(--h);background:var(--solnce);transform-origin:bottom;transform:scaleY(var(--p,1))}.rost i:first-of-type{height:calc(var(--h)/var(--x));background:#fff;transform:none}
+.rost b{position:absolute;left:0;top:0;white-space:nowrap;font:700 clamp(32px,4.2vw,64px)/1 var(--zag)}.rost figcaption{font-size:16px;margin-top:10px}.rost figure{display:grid;grid-template-rows:1fr 48px}
+.nova{background:#07080c;color:#fff;grid-template-columns:1.1fr 1fr;overflow:hidden;background-image:linear-gradient(90deg,#07080c 38%,#07080c00 64%),url(../img/nova.webp);background-size:auto,auto 100%;background-position:0 0,right 0 top 0;background-repeat:no-repeat}
+.nova .ruka{color:var(--marker-svet)}.nova .z path{stroke:var(--marker-svet)}
+.okna{display:grid;grid-template-columns:repeat(15,1fr);gap:6px;margin-top:26px;max-width:560px}.okna i{aspect-ratio:3/4;background:#2a2f3f;transition:background-color .2s}.okna i.on{background:var(--solnce)}
+.schet{font-weight:600;margin-top:12px!important}
